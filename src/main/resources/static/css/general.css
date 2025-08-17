@@ -1,0 +1,28 @@
+html{
+    background-color: black;
+}
+#login{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: 4em;
+}
+
+.general-form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    max-width: 700px;
+    padding: 2em;
+    gap: 1.5em;
+    border-radius: 10px;
+    border: 2px solid blue;
+    transition: all 0.3s ease;
+}
+
+.title{
+    color: white;
+}
+
+

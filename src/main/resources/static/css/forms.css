@@ -1,0 +1,45 @@
+form{
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    gap: 1em;
+}
+form div{
+    display: flex;
+    width: 100%;
+    gap: 1em;
+}
+
+form div .input{
+    background-color: black;
+    width: 70%;
+    height: fit-content;
+    color: white;
+}
+
+.input::placeholder {
+    color: white;
+}
+
+.label{
+    width: 30%;
+    color: white;
+}
+
+
+
+
+input:-webkit-autofill,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:active {
+    -webkit-box-shadow: 0 0 0 1000px #0a0a0a inset !important; /* fondo */
+    -webkit-text-fill-color: #ffffff !important;
+    transition: background-color 5000s ease-in-out 0s !important;
+}
+
+input:-moz-autofill,
+input:-moz-autofill:focus {
+    box-shadow: 0 0 0 1000px #0a0a0a inset !important;
+    -moz-text-fill-color: #ffffff !important;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Registro de usuario</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" th:href="@{/css/general.css}">
+    <link rel="stylesheet" th:href="@{/css/forms.css}">
+    <meta charset="UTF-8" />
+</head>
+<body>
+  <section class="general-form">
+        <h2 class="title">Regístrate</h2>
+        <div th:if="${error}">
+            <p style="color: red;" th:text="${error}"></p>
+        </div>
+        <form th:action="@{/register}" method="post">
+            <div>
+                <label class="label" for="username">Correo:</label>
+                <input class="input is-info" type="email" id="username" name="username" placeholder="example@gmail.com">
+            </div>
+            <div>
+                <label class="label" for="password">Contraseña:</label>
+                <input  class="input is-info" minlength="8"  type="password" id="password" name="password"  placeholder="********"/>
+            </div>
+            <div>
+                <label class="label" for="confirmPassword">Confirmar contraseña:</label>
+                <input class="input is-info" minlength="8"   type="password" id="confirmPassword" name="confirmPassword" placeholder="********"/>
+            </div>
+            <button  type="submit" class="button is-link is-dark">Registrar</button>
+
+        </form>
+        <p>¿Ya tienes cuenta? <a th:href="@{/login}">Inicia sesión aquí</a></p>
+  </section>
+</body>
+</html>

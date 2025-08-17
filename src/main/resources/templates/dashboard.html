@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" th:href="@{/css/general.css}">
+    <title>Dashboard</title>
+</head>
+<body>
+    <h1 class="title">Bienvenido a tu dashboard</h1>
+    <form action="/logout" method="post">
+        <input type="hidden" th:name="${_csrf.parameterName}" th:value="${_csrf.token}"/>
+        <button type="submit" class="button is-link is-dark" >Cerrar sesión</button>
+    </form>
+</body>
+</html>

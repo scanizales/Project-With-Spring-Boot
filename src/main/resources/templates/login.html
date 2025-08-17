@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ingresar</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" th:href="@{/css/general.css}">
+    <link rel="stylesheet" th:href="@{/css/forms.css}">
+</head>
+<body>
+    <div id="login">
+        <section class="general-form">
+            <h1 class="title">Iniciar sesión</h1>
+            <div th:if="${param.registerSuccess}">
+                <p style="color:green;">¡Registro exitoso! Por favor, inicia sesión.</p>
+            </div>
+            <div th:if="${session.error}">
+                <p style="color:red" th:text="${session.error}"></p>
+            </div>
+            <form th:action="@{/login}" method="post">
+                <div class="field">
+                    <label class="label" for="username">Usuario:</label>
+                    <input class="input is-info" type="email" id="username" name="username" placeholder="example@gmail.com" required/>
+                </div>
+                <div class="field">
+                    <label for="password" class="label">Contraseña</label>
+                    <input class="input is-info" type="password" id="password" name="password" placeholder="*********" required/>
+                </div>
+                <button type="submit" class="button is-link is-dark"><strong>Ingresar</strong></button>
+            </form>
+            <p>¿Aún no tienes cuenta? <a th:href="@{/register}">Regístrate aquí</a></p>
+        </section>
+    </div>
+</body>
+</html>
